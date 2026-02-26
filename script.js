@@ -14,12 +14,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Menu Page Logic ---
     const menuList = document.getElementById('menu-list');
     const menuItems = [
-        { id: 1, name: "Special Chicken Biryani", description: "Authentic, aromatic Basmati rice cooked with tender chicken pieces, yogurt, and a blend of traditional spices.", price: 450, img: "Special Chicken Biryani.jpg" },
-        { id: 2, name: "Chicken Karahi (Half)", description: "Succulent chicken cooked in a rich tomato-based gravy with green chilies, ginger, and traditional Pakistani spices.", price: 600, img: "Chicken Karahi (Half).jpg" },
-        { id: 3, name: "Daal Chawal with Achar", description: "Comforting lentil curry served with steamed rice and a tangy mixed pickle.", price: 280, img: "Daal Chawal with Achar.jpg" },
-        { id: 4, name: "Shami Kebab (2 Pcs)", description: "Delicious pan-fried patties made from minced meat (beef/chicken) and split chickpeas, seasoned with spices.", price: 200, img: "Shami Kebab.jpg" },
-        { id: 5, name: "Vegetable Pulao", description: "Fragrant rice dish cooked with fresh seasonal vegetables and mild spices.", price: 320, img: "Vegetable Pulao.jpg" },
-        { id: 6, name: "Gajar Ka Halwa (Single Serve)", description: "A traditional Pakistani dessert made with grated carrots, milk, sugar, and cardamom, garnished with nuts.", price: 250, img: "Gajar Ka Halwa (Single Serve).jpg" }
+        { id: 1, name: "Special Chicken Biryani", description: "Authentic, aromatic Basmati rice cooked with tender chicken pieces, yogurt, and a blend of traditional spices.", price: 450, img: "/images/Special Chicken Biryani.jpg" },
+        { id: 2, name: "Chicken Karahi (Half)", description: "Succulent chicken cooked in a rich tomato-based gravy with green chilies, ginger, and traditional Pakistani spices.", price: 600, img: "/images/Chicken Karahi (Half).jpg" },
+        { id: 3, name: "Daal Chawal with Achar", description: "Comforting lentil curry served with steamed rice and a tangy mixed pickle.", price: 280, img: "/images/Daal Chawal with Achar.jpg" },
+        { id: 4, name: "Shami Kebab (2 Pcs)", description: "Delicious pan-fried patties made from minced meat (beef/chicken) and split chickpeas, seasoned with spices.", price: 200, img: "/images/Shami Kebab.jpg" },
+        { id: 5, name: "Vegetable Pulao", description: "Fragrant rice dish cooked with fresh seasonal vegetables and mild spices.", price: 320, img: "/images/Vegetable Pulao.jpg" },
+        { id: 6, name: "Gajar Ka Halwa (Single Serve)", description: "A traditional Pakistani dessert made with grated carrots, milk, sugar, and cardamom, garnished with nuts.", price: 250, img: "/images/Gajar Ka Halwa (Single Serve).jpg" }
     ];
 
     if (menuList) {

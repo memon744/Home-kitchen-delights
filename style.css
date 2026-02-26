@@ -172,7 +172,7 @@ nav.active ul li {
 
 /* Hero Section */
 .hero-section {
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('bg.jpg') no-repeat center center/cover;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('/image/bg.jpg') no-repeat center center/cover;
     color: var(--white-color);
     text-align: center;
     padding: 100px 20px;
